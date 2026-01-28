@@ -1,0 +1,26 @@
+[
+  {
+    "name": "React",
+    "url": "https://reactjs.org",
+    "description": "A JavaScript library for building user interfaces",
+    "category": "Frontend",
+    "tags": ["javascript", "ui", "library"],
+    "image": "https://reactjs.org/logo-og.png"
+  },
+  {
+    "name": "Vue.js",
+    "url": "https://vuejs.org",
+    "description": "Progressive JavaScript framework",
+    "category": "Frontend",
+    "tags": ["javascript", "framework"],
+    "image": "https://vuejs.org/images/logo.png"
+  },
+  {
+    "name": "Django",
+    "url": "https://www.djangoproject.com",
+    "description": "High-level Python web framework",
+    "category": "Backend",
+    "tags": ["python", "web", "framework"],
+    "image": "https://www.djangoproject.com/m/img/logos/django-logo-positive.png"
+  }
+]
